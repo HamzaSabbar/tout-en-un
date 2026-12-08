@@ -12,7 +12,7 @@ The application includes student learning flows, content administration, subject
 
 ## Local development
 
-From `tout-en-un-app/`, follow the application setup and architecture documentation, copy the environment template and configure an isolated development database. Install packages with `npm ci` and run `npm run dev` once the database and environment are configured.
+From `tout-en-un-app/`, follow the application setup and architecture documentation, copy the environment template and configure an isolated development database. Install packages with `pnpm install --frozen-lockfile` and run `npm run dev` once the database and environment are configured.
 
 Quality commands: `npm run typecheck`, `npm run lint`, `npm test`, and `npm run test:e2e` (requires a configured test environment).
 
